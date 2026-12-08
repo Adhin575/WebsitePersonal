@@ -162,14 +162,14 @@ export const resumeData: ResumeData = {
         {
           type: "image",
           url:
-            "media/images/Screenshot 2026-04-29 111758.png",
+            "https://lh3.googleusercontent.com/d/1HeUHIWj8K5uMi3bOwugUvZPron2nrd1E",
           caption: "Spacecraft CAD"
         },
         {
           type: "image",
           url:
-            "media/images/Screenshot 2026-11-16 215854.png",
-          caption: "Satellite ConOps"
+            "https://lh3.googleusercontent.com/d/1gSLDGNww5uq2bUM86kq536B16bH0EH_H",
+          caption: "Mission Patch"
         }
       ],
       attachments: {
@@ -633,6 +633,14 @@ export const resumeData: ResumeData = {
   ],
 
   professionalExperiences: [
+    {
+      id: "bioserve-intern",
+      role: "Data Scientist and Graduate Research Assistant",
+      organization: "BioServe Space Technologies, University of Colorado Boulder, USA",
+      description:
+        "Researched about workload and its relationship with cognitive fatigue using eye and pupil tracking biomarkers such as cognitive load, attention type classifiers, and conscious perception index. Project was in collaboration with SOMA reality and I was a reseacher under Dr. Allison Hayman and Dr. Prachi Dutta.",
+      duration: "Oct 2026 - Present"
+    },
     {
       id: "intern-ret",
       role: "R&D Aerospace Engineer (Internship & Part-Time)",

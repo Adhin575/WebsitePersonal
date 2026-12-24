@@ -1,3 +1,4 @@
+
 export interface GalleryItem {
   type: 'image' | 'video';
   url: string;
@@ -86,34 +87,24 @@ export interface ResumeData {
   };
 }
 
-// Temporary self-contained thumbnail for projects without supplied media.
-// Replace each placeholder with the corresponding project image URL when available.
-const projectPlaceholder = (label: string): string =>
-  "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><rect width="800" height="450" fill="#101d30"/><path d="M0 350L800 100M0 400L800 150" stroke="#304a67" stroke-width="2"/><rect x="40" y="40" width="720" height="370" rx="12" fill="none" stroke="#5c7a9a"/><text x="400" y="225" text-anchor="middle" dominant-baseline="middle" font-family="Arial,sans-serif" font-size="34" fill="#e8eef5">${label}</text></svg>`
-  );
-
 export const resumeData: ResumeData = {
   name: "Adhindra VS",
 
   title: "Aerospace & Mechanical Engineer",
 
   summary:
-    "Aerospace and mechanical engineer with an M.S. in Aerospace Engineering Sciences from the University of Colorado Boulder (4.0 GPA), specializing in spacecraft systems engineering, mission design, astrodynamics, and autonomous navigation. Experienced in CubeSat development, assembly, integration and testing, fault protection, flight software architecture, and propulsion systems analysis. Proficient in MATLAB, Python, STK, and GMAT, with two peer-reviewed publications and multidisciplinary engineering leadership experience.",
+    "Aspiring engineer specializing in bioastronautics, space mission and satellite design, astrodynamics, with additional skills in additive manufacturing, CAD/CAE, Python, and structural analysis.",
 
   about:
-    "I am an aerospace and mechanical engineer with a background in spacecraft systems engineering, bioastronautics, computational engineering, and autonomous navigation. My work spans CubeSat assembly, integration and testing, cislunar mission design, spacecraft fault protection, cooperative robotic localization, ECLSS modeling, and propulsion systems analysis. At BioServe Space Technologies, I study workload and cognitive fatigue using eye-tracking data. My research interests include autonomous spacecraft operations, lunar exploration, human spaceflight systems, and multidisciplinary engineering design. I also have experience in additive manufacturing research, with two peer-reviewed publications and an Indian design patent.",
+    "MS Aerospace Engineering student specializing in Bioastronautics, with hands-on experience in CubeSat missions and space mission development. Worked on SWARM-ex and MAXWELL CubeSat programs, along with other mechanical and aerospace projects. Research and industry interests include mission and spacecraft design, ECLSS systems, spacesuit design, habitat design, UAV formulation, and Lunar space missions.",
 
   strengths: [
-    "Space Mission Design & Spacecraft Systems Engineering",
-    "Astrodynamics, GNC & Autonomous Navigation",
-    "State Estimation & Sensor Fusion",
-    "Spacecraft AI&T, Verification & Validation",
-    "Flight Software Architecture & Fault Protection",
-    "Bioastronautics & ECLSS Modeling",
-    "Computational Engineering & Mechanical Analysis",
+    "Space Mission Design & Satellite Systems Design",
     "Advanced Additive Manufacturing (FDM, Composites)",
-    "Technical Leadership & Project Management"
+    "Astrodynamics and Satellite Navigation",
+    "Bio-Astronautics and Systems Engineering",
+    "Technical Leadership & Project Management",
+    "Mechanical Design and Analysis"
   ],
 
   education: [
@@ -121,11 +112,11 @@ export const resumeData: ResumeData = {
       institution: "University of Colorado - Boulder",
       degree:
         "M.S. in Aerospace Engineering Sciences (Focus: Bioastronautics)",
-      duration: "Aug 2025 - Dec 2026",
+      duration: "Aug 2025 - present",
       highlights: [
         "Certification in Satellite Systems Design",
-        "Special Topics in Astrodynamics, Satellite Navigation, and Systems Engineering",
-        "Relevant Coursework: Spacecraft Design, Space Mission Design and Development, Systems Engineering, Spaceflight Dynamics, Spacecraft ADCS and GNSS Systems, ECLSS System Design, Space Habitat Design, Space Life Sciences"
+        "Special Topics in Astrodynamics, Satellite Navigation, and Engineering Management",
+        "Relevant Coursework: ECLSS Systems, Space Habitat Design, Space Life Sciences, Spacecraft Design, Space Mission Design and Development, Systems Engineering"
       ],
       gpa: "4.0/4.0"
     },
@@ -136,7 +127,7 @@ export const resumeData: ResumeData = {
       duration: "Aug 2021 - May 2025",
       highlights: [
         "Minor in Communications and Media Arts",
-        "Relevant Coursework: Mechatronics, Computational Fluid Dynamics, Mechanics of Composite Materials, Finite Element Methods, Computational Methods in Mechanical Engg., Advanced Thermodynamics, Additive Manufacturing Techniques"
+        "Relevant Coursework: Mechatronics, Computational Fluid Dynamics, Mechanics of Composite Materials, Finite Element Methods, Computational Methods in Mechanical Engg., Advanced Thermodynamics"
       ],
       gpa: "9.02/10 (High Distinction)"
     }
@@ -148,7 +139,7 @@ export const resumeData: ResumeData = {
       title: "Cooperative Air-Ground Robot (UAV / UGV) Localization",
       role: "State Estimation and Navigation Algorithms Engineer",
       duration: "Sep 2026 - Dec 2026",
-      thumbnail: projectPlaceholder("Cooperative UAV / UGV Localization"),
+      thumbnail: "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23101d30%22%2F%3E%3Cpath%20d%3D%22M0%20350L800%20100M0%20400L800%20150%22%20stroke%3D%22%23304a67%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%2240%22%20width%3D%22720%22%20height%3D%22370%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%235c7a9a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22225%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20fill%3D%22%23e8eef5%22%3ECooperative%20UAV%20%2F%20UGV%20Localization%3C%2Ftext%3E%3C%2Fsvg%3E",
       technologies: [
         "MATLAB",
         "State Estimation",
@@ -180,7 +171,7 @@ export const resumeData: ResumeData = {
       title: "Phalanx 1B Targeting CIWS System Design",
       role: "Lead Systems Engineer",
       duration: "Sep 2026 - Dec 2026",
-      thumbnail: projectPlaceholder("Phalanx Systems Engineering"),
+      thumbnail: "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23101d30%22%2F%3E%3Cpath%20d%3D%22M0%20350L800%20100M0%20400L800%20150%22%20stroke%3D%22%23304a67%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%2240%22%20width%3D%22720%22%20height%3D%22370%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%235c7a9a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22225%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20fill%3D%22%23e8eef5%22%3EPhalanx%20Systems%20Engineering%3C%2Ftext%3E%3C%2Fsvg%3E",
       technologies: [
         "Systems Engineering",
         "Requirements Management",
@@ -209,7 +200,7 @@ export const resumeData: ResumeData = {
       title: "A Reduced-Order Model of the Simulation Testbed for Exploration Vehicle ECLSS (STEVE)",
       role: "Individual Researcher",
       duration: "Sep 2026 - Dec 2026",
-      thumbnail: projectPlaceholder("STEVE ECLSS Reduced-Order Model"),
+      thumbnail: "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20450%22%3E%3Crect%20width%3D%22800%22%20height%3D%22450%22%20fill%3D%22%23101d30%22%2F%3E%3Cpath%20d%3D%22M0%20350L800%20100M0%20400L800%20150%22%20stroke%3D%22%23304a67%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%2240%22%20y%3D%2240%22%20width%3D%22720%22%20height%3D%22370%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22%235c7a9a%22%2F%3E%3Ctext%20x%3D%22400%22%20y%3D%22225%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2234%22%20fill%3D%22%23e8eef5%22%3ESTEVE%20ECLSS%20Reduced-Order%20Model%3C%2Ftext%3E%3C%2Fsvg%3E",
       technologies: [
         "ECLSS",
         "V-HAB",
@@ -256,7 +247,7 @@ export const resumeData: ResumeData = {
         overview:
           "Led the spacecraft Fault Detection, Isolation, and Recovery (FDIR) design and served as Flight/Simulation Software second. Developed subsystem fault logic, escalation and containment strategies, Safe Hold configurations, and mode-dependent responses for proximity operations and loss of communications.",
         results:
-          "Produced the preliminary-design Fault Protection Design Document, including nearly 300 documented faults classified from F0 to F4, subsystem response matrices, Level 3/4 requirements, single-point failure analysis, and verification approach. Contributed to flight-software architecture, operational modes, and state-machine planning."
+          "Produced the preliminary-design Fault Protection Design Document, including fault classifications, subsystem response matrices, Level 3/4 requirements, single-point failure analysis, and verification approach. Contributed to flight-software architecture, operational modes, and state-machine planning."
       },
       impact:
         "Established a traceable, mission-wide fault protection framework intended to protect spacecraft survivability and mission continuity during autonomous cislunar operations.",
@@ -350,7 +341,7 @@ export const resumeData: ResumeData = {
         overview:
           "Modeled a periodic NRHO using the Earth–Moon CR3BP, differential correction, state-transition matrices, and Floquet analysis. Extended the stability investigation to solar perturbations and compared full-state LQR with invariant/Floquet-mode-aligned feedback.",
         results:
-          "Converged the reference periodic orbit to about 2.94 × 10⁻¹¹ closure error and identified an unstable Floquet multiplier magnitude of 2.214. Both controllers tracked the test disturbance; the tuned LQR used less total ΔV (0.03406 versus 0.05498 in the reported simulation). Presented the research at the departmental aerospace conference, placing among the top 10 of 50 graduate participants, including doctoral students."
+          "Converged the reference periodic orbit to about 2.94 × 10⁻¹¹ closure error and identified an unstable Floquet multiplier magnitude of 2.214. Both controllers tracked the test disturbance; the tuned LQR used less total ΔV (0.03406 versus 0.05498 in the reported simulation)."
       },
       impact:
         "Quantified the trade-off between manifold-aware control and full-state LQR, informing autonomous station-keeping strategies for future cislunar platforms such as Lunar Gateway.",
@@ -438,7 +429,7 @@ export const resumeData: ResumeData = {
         overview:
           "Led development of the Python/PyQt ground-station interface for Arduino telemetry, live plotting, diagnostics, recording, and fan control. Supported structural fabrication, 3D-printed enclosure and bulkhead testing, and integration of the isotope payload into the Black Swift S3 platform.",
         results:
-          "Delivered and demonstrated the ground-station interface with raw-packet diagnostics, fan-speed commands, and offline analysis capability. Supported mechanical fit, loading and integration tests, with fabrication using 25% of the budget compared with the 50% allocation; the ORR documented an as-built payload and verification results ahead of operational flight activities."
+          "Delivered and demonstrated the ground-station interface with raw-packet diagnostics, fan-speed commands, and offline analysis capability. Supported mechanical fit, loading and integration tests; the ORR documented an as-built payload and verification results ahead of operational flight activities."
       },
       impact:
         "Advanced a compact airborne isotope-sampling payload toward operational readiness by linking telemetry and airflow control with practical fabrication, test, and UAV integration.",
@@ -493,7 +484,7 @@ export const resumeData: ResumeData = {
         overview:
           "Served as Principal Investigator, Project Manager, and Lead Engineer on the mission concept. Coordinated science traceability, near-infrared spectrometer/camera selection, spacecraft and mission architecture, concepts of operations, subsystem interfaces, budgets, schedules, risks, and verification planning.",
         results:
-          "Delivered a comprehensive preliminary mission proposal with requirements, a phased trajectory and operations plan, spacecraft sizing and subsystem trades, a programmatic budget, risk register, and verification matrix. The proposed payload targets ≤500-m mapping resolution for PSRs at least 10 km across. The mission design achieved a reported 24% cost reduction."
+          "Delivered a comprehensive preliminary mission proposal with requirements, a phased trajectory and operations plan, spacecraft sizing and subsystem trades, a programmatic budget, risk register, and verification matrix. The proposed payload targets ≤500-m mapping resolution for PSRs at least 10 km across."
       },
       impact:
         "Developed a traceable, resource-conscious lunar water-ice mapping concept intended to inform volatile science and future Artemis in-situ resource utilization planning.",
@@ -577,7 +568,7 @@ export const resumeData: ResumeData = {
       id: "maxwell",
       title: "Maxwell and SWARM-Ex CubeSat Programs",
       role: "AI&T, Systems and Structural Engineer",
-      duration: "Aug 2025 - May 2026",
+      duration: "Aug 2025 - present",
       thumbnail:
         "https://lh3.googleusercontent.com/d/1L7iUe-4On_zYTXlpLUMLhvpAlTh35OnQ",
       technologies: [
@@ -660,7 +651,7 @@ export const resumeData: ResumeData = {
       id: "fgm-apparatus",
       title: "Functionally Graded Materials Apparatus using Electromagnetic Separation Methods",
       role: "Researcher / Design Patent Holder",
-      duration: "Aug 2024 - May 2025",
+      duration: "Aug 2023 - Sep 2024",
       thumbnail:
         "https://lh3.googleusercontent.com/d/15zBK97adxXQn7lXKa1FBHf6zU964hhhl",
       technologies: [
@@ -740,7 +731,7 @@ export const resumeData: ResumeData = {
       role: "Data Scientist and Graduate Research Assistant",
       organization: "BioServe Space Technologies, University of Colorado Boulder, USA",
       description:
-        "Investigated the relationship between workload and fatigue, particularly cognitive fatigue, using eye- and pupil-tracking biomarkers including cognitive load, attention type classifier, conscious perception index, and extended gaze metrics. Conducted data acquisition and analysis using the SOMA Reality AWARE Dashboard and Unity-based eye-tracking warehouse gameplay under Dr. Allison Hayman and Dr. Prachi Dutta.",
+        "Researched about workload and its relationship with cognitive fatigue using eye and pupil tracking biomarkers such as cognitive load, attention type classifiers, and conscious perception index. Project was in collaboration with SOMA reality and I was a reseacher under Dr. Allison Hayman and Dr. Prachi Dutta.",
       duration: "Oct 2026 - Present"
     },
     {
@@ -750,14 +741,6 @@ export const resumeData: ResumeData = {
       description:
         "Developed a MATLAB-based N-node turbopump vibration model with customizable design parameters. Worked on the design optimization of an 80-bar liquid methane (LCH4)/LOX turbopump and am developing an integrated MATLAB engineering interface for parametric rocket-engine component design, analysis, and optimization.",
       duration: "Jul 2026 - Present"
-    },
-    {
-      id: "cubesat-ait-experience",
-      role: "AI&T, Systems and Structural Engineer",
-      organization: "MAXWELL and SWARM-Ex CubeSat Programs, University of Colorado Boulder",
-      description:
-        "Supported thermal testing, structural stability assessment, prototype testing, and integration of the PLDC component for the 6U MAXWELL CubeSat. Developed a systems verification and validation test plan and detailed interface requirements documentation for the SWARM-Ex CubeSat program.",
-      duration: "Aug 2025 - May 2026"
     },
     {
       id: "aaeio",
